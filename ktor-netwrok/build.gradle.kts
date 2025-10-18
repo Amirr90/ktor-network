@@ -34,7 +34,7 @@ dependencies {
 
 }
 
-publishing {
+/*publishing {
     publications {
         create<MavenPublication>("release") {
             groupId = "com.amir.ktor-network"        // 👈 your package group
@@ -70,5 +70,20 @@ publishing {
             url = uri("${rootProject.buildDir}/repo") // ✅ local maven repo
         }
     }
+}*/
+
+
+afterEvaluate {
+    publishing {
+        publications {
+            create<MavenPublication>("release") {
+                from(components["java"])
+                groupId = "com.amir-ktor"
+                artifactId = "ktor-netwrok"
+                version = "1.0.0"
+            }
+        }
+    }
 }
+
 
