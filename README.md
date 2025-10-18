@@ -1,3 +1,5 @@
+Tag 1.0
+
 Step 1: Add it in your root settings.gradle at the end of repositories:
 
 	dependencyResolutionManagement {
